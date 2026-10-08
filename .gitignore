@@ -32,3 +32,6 @@ training/out/
 # Report build products
 report/**/*.pdf
 !report/figures/*.pdf
+
+# Course PDFs kept beside the repo, not in it
+/*.pdf
