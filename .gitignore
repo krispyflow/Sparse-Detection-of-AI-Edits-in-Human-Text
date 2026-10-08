@@ -1,0 +1,34 @@
+# Environments
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Data: commit scripts and small hand-checkable samples only.
+# Anything large lives on the shared drive (see data/README.md).
+data/raw/
+data/cache/
+data/corpora/
+data/**/*.parquet
+data/**/*.arrow
+data/**/*.bin
+data/**/*.npy
+*.jsonl
+*.jsonl.gz
+!data/samples/human_docs.jsonl
+!data/samples/edit_bank.jsonl
+
+# Models and training outputs
+checkpoints/
+runs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+training/out/
+
+# Report build products
+report/**/*.pdf
+!report/figures/*.pdf
